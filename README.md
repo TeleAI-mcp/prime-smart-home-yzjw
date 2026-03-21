@@ -1,2 +1,3 @@
-# prime-smart-home-yzjw
-Automated issue comment bot repository
+# Prime Smart Home Yzjw
+
+Automated issue comment bot repository.
